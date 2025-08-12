@@ -1,0 +1,123 @@
+body.dark-mode {
+    background: #181a1b !important;
+    color: #e0e0e0;
+}
+.dark-mode .bg-white {
+    background: #23272b !important;
+    color: #e0e0e0;
+}
+.dark-mode .sudoku-grid {
+    background: #23272b;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.3);
+}
+.dark-mode .sudoku-cell {
+    background: #181a1b;
+    color: #e0e0e0;
+    border-color: #444;
+}
+.dark-mode .sudoku-cell.fixed {
+    background: #23272b;
+    color: #90caf9;
+    border-color: #1976d2;
+}
+.dark-mode .sudoku-cell:focus {
+    background: #23272b;
+    box-shadow: 0 0 0 2px #90caf9;
+}
+.sudoku-cell.error {
+    background: #ffebee;
+    border-color: #d32f2f;
+}
+.dark-mode .sudoku-cell.error {
+    background: #2d1a1a;
+    border-color: #d32f2f;
+}
+.sudoku-grid {
+    display: grid;
+    grid-template-columns: repeat(9, 1fr);
+    grid-template-rows: repeat(9, 1fr);
+    gap: 2px;
+    margin: 0 auto 4px auto;
+    width: 48vw;
+    max-width: 260px;
+    height: 48vw;
+    max-height: 260px;
+    aspect-ratio: 1/1;
+    background: #f8f9fa;
+    border-radius: 10px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+}
+
+.sudoku-cell {
+    width: 100%;
+    height: 100%;
+    text-align: center;
+    font-size: 1rem;
+    border: 1px solid #bbb;
+    background: #fff;
+    border-radius: 6px;
+    transition: box-shadow 0.2s, background 0.2s;
+    box-shadow: 0 1px 2px rgba(0,0,0,0.04);
+}
+.sudoku-cell:focus {
+    outline: none;
+    box-shadow: 0 0 0 2px #0d6efd;
+    background: #e3f2fd;
+}
+.sudoku-cell:hover:not(:disabled) {
+    background: #f1f8e9;
+    cursor: pointer;
+}
+.sudoku-cell.fixed {
+    background: #e9ecef;
+    font-weight: bold;
+    color: #495057;
+    border: 1.5px solid #0d6efd;
+}
+
+.sudoku-cell {
+    border-left: 1px solid #bbb;
+    border-top: 1px solid #bbb;
+}
+.sudoku-cell.block-left {
+    border-left: 3px solid #333;
+}
+.sudoku-cell.block-top {
+    border-top: 3px solid #333;
+}
+.sudoku-cell.block-right {
+    border-right: 3px solid #333;
+}
+.sudoku-cell.block-bottom {
+    border-bottom: 3px solid #333;
+}
+
+@media (max-width: 600px) {
+    .sudoku-grid {
+        width: 96vw;
+        height: 96vw;
+        max-width: 96vw;
+        max-height: 96vw;
+        border-radius: 7px;
+    }
+    .sudoku-cell {
+        font-size: 0.7rem;
+        border-radius: 2px;
+        padding: 0;
+    }
+    .container {
+        padding: 0.2rem !important;
+    }
+    .bg-white {
+        padding: 0.2rem !important;
+    }
+}
+        .sudoku-cell {
+            padding: 0;
+        }
+        .container {
+            padding: 0.5rem !important;
+        }
+        .bg-white {
+            padding: 0.5rem !important;
+        }
